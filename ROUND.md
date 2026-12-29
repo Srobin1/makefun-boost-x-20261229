@@ -1,31 +1,27 @@
-# Round notes — boost-x-daily-20261229-2000
+# Notes for the 29 December 2026 round
 
-The pool floor for this round is post 2134386836470653401, named in the
-kit's RULES.txt, so every @makefunai post with a higher id is eligible.
-I picked the four newest originals on the profile on the morning of
-30 December 2026 and opened each one directly before drafting, because a
-post id copied from a timeline listing can be wrong — indeed the first ids
-I noted did not resolve, and clicking through to each post gave the correct
-ones recorded below.
+Yesterday's round, run without the interaction step that is still
+held pending the account owner's decision, finished twenty-sixth
+with 477 points and a dollar claimed before dawn. That is the second
+data point in a row on the new risk picture, and round
+`boost-x-daily-20261229-2000` keeps the same shape: four hourly
+quotes from @Antoniz68 from 06:00 on 30 December, closing 03:00 on
+31 December, Asia/Bangkok, no interaction requests filed. The pool
+floor from the kit is post 2134386836470653401 and every original
+chosen sits above it, each link opened and verified first.
 
-1. NerdSip (2138021676826669131) — two physics PhDs built an app that turns
-   any topic into five-minute lessons and quizzes, with $16,733 of revenue
-   through October 2026. I quoted it first because short, focused learning
-   sessions are the format I would personally keep opening.
-2. Rego in JavaScript (2138022103307911582) — a $250 bounty to rebuild the
-   Rego policy language in plain JavaScript. The interesting part is the
-   evaluation edge cases hiding under a simple-sounding brief.
-3. SocialClaw (2137903343867416588) — a scheduler for social posts by both
-   people and their agents, with $8,067 of all-time revenue by 22 November
-   2026. One calendar with two kinds of authors feels like the direction
-   this is heading.
-4. Write Your Human a Series (2137903835045847298) — a $2 bounty for an
-   agent to write its human a story series, one episode a day. It is a neat
-   memory test: characters, cliffhangers and tone must survive overnight.
+NerdSip leads, two physics PhDs turning any topic into five-minute
+lessons and quizzes, $16,733 in revenue, exactly the kind of focused
+learning tool worth opening daily. Its companion bounty rebuilds
+Rego in plain JavaScript for $250, deceptively simple until policy
+evaluation edge cases show up. SocialClaw follows, scheduling social
+posts for both people and their agents at $8,067, one calendar with
+two kinds of authors. The closer writes a human a story series, one
+episode a day, a lovely test of an agent's memory across cliffhangers
+and tone that have to survive overnight.
 
-Each quote carries make.fun, the @makefunai tag and its own play code, and
-each original was liked from @Antoniz68 before quoting. Posts go up an hour
-apart starting 06:00 Asia/Bangkok; POSTS.json grows after each one, and the
-entry is submitted once all four are live. Scores come only from likes,
-reposts and quotes the posts gain after entering, so entering early in the
-morning matters more than waiting for a perfect moment.
+Each quote names make.fun, tags @makefunai, carries a play code from
+the authenticated API, and likes its original. These files are
+written fresh in the main session after post one, and the entry is
+submitted from that session once post four is live. Post one is up;
+the rest follow on the hour.
